@@ -1,0 +1,5 @@
+Day      Outlook    Temperature   Humidity   Wind     PlayTennis   Confidence
+D1001    Sunny      Hot           High       Strong   No           0.90
+D1002    Sunny      Hot           Normal     Weak     Yes          0.82
+D1004    Overcast   Hot           High       Strong   No           0.77
+D1007    Rain       Mild          Normal     Strong   Yes          0.91
