@@ -1,9 +1,8 @@
 #-------------------------------------------------------------------------
-# AUTHOR: your name
+# AUTHOR: Alexander
 # FILENAME: naive_bayes.py
-# SPECIFICATION: Train a Gaussian Naive Bayes classifier on weather_training.csv
-#                and output predictions for weather_test.csv instances where
-#                classification confidence is >= 0.75.
+# SPECIFICATION: Train a Gaussian Naive Bayes classifier on weather_training.csv and
+# output predictions for weather_test.csv instances where classification confidence is >= 0.75.
 # FOR: CS 4210- Assignment #2
 # TIME SPENT: how long it took you to complete the assignment
 #-----------------------------------------------------------*/
